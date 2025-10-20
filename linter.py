@@ -3,7 +3,7 @@ from SublimeLinter.lint import NodeLinter
 class Lunte(NodeLinter):
   cmd = 'lunte --verbose'
   name = 'Lunte'
-  regex = r'^\/.+:(?P<line>\d+):(?P<col>\d+)\s\s(?P<message>.+)'
+  regex = r'^.+:(?P<line>\d+):(?P<col>\d+)\s\s(?P<message>.+)'
 
   defaults = {
     'enable_if_dependency': True,
