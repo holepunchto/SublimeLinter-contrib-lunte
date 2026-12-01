@@ -1,4 +1,6 @@
 SublimeLinter-contrib-lunte
 
-Install the latest version of lunte:
-npm install -g lunte
+Install lunte in your project or globally:
+
+    npm install --save-dev lunte
+    npm install --global lunte
